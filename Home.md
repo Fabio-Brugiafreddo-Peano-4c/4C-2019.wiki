@@ -5,4 +5,4 @@ la stampa avviene in modo diverso ogni volta. Questo perchè il sistema operativ
 # Esercizio 2
 Abbiamo fatto l'esercizio 2 per verificare che il main sia un thread e che va in conflitto con il thread di un'altra classe.
 abbiamo creato due classi Inc1000 che incrementano un contatore (dichiarato statico) di 1 per 1000 volte.
-Però quando lo stampiamo ci da un valore vicino a zero perchè count è una variabile di classe e quindi comune ai 3 thread e il main decide quale eseguire prima e quindi ogni volta si sovrascrive. Per superare il problema abbiamo utilizzato la keyword Syncronized, che impedisce al metodo di essere interrotto mentre è in esecuzione 
+Però quando lo stampiamo ci da un valore vicino a zero perchè count è una variabile di classe e quindi comune ai 3 thread e il main decide quale eseguire prima e quindi ogni volta si sovrascrive. Per superare il problema abbiamo utilizzato la keyword Syncronized, che impedisce al metodo di essere interrotto mentre è in esecuzione. Fatto cio il contatore stamperà 2000
